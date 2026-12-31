@@ -1,0 +1,30 @@
+PARADISE HUNTER: A CRY FOR FREEDOM - asset credits and licences
+================================================================
+
+Engine
+- Godot Engine 4.3 (MIT licence) - https://godotengine.org
+
+Sound effects (Level 1, v6)
+- sfx_mg, sfx_cannon, sfx_explosion, sfx_pulse, sfx_pickup, sfx_upgrade, sfx_click,
+  sfx_boss_song, loop_engine, loop_drone, loop_underwater:
+  procedurally synthesised for this project (numpy script work/tools/gen_sfx.py).
+  Own work, dedicated to the public domain (CC0 1.0).
+- sfx_shot, sfx_hit, sfx_splash, sfx_machete: procedurally synthesised for this project (CC0 1.0).
+
+Music
+- music_loop.ogg: procedurally generated 132 BPM loop made for this project (CC0 1.0).
+
+Textures / sky
+- rock_face_03, coast_sand_01 textures and the sky panorama (sky_2k, converted from an HDRI):
+  Poly Haven - https://polyhaven.com - CC0 1.0.
+- palm_frond, jungle_bush, canopy, planks, muzzle_flash, bird, portraits, intro scenes:
+  AI-generated for this project (owned by the project owner).
+
+3D models
+- Boats (Mk I / Mk II / Mk III), gunboat, jet ski, Warhog, MG, characters (Brian, Alexandra, Kai),
+  mermaid, diver, Siren Queen, nipa hut, corals: generated with Meshy (paid Pro plan; outputs owned
+  by the account holder) from AI-generated reference images.
+- Everything else (karst islands, villages, piers, mangroves, drones, mines, wreck, vault, reef):
+  procedural geometry written for this project.
+
+No third-party copyrighted sounds or models are included.
