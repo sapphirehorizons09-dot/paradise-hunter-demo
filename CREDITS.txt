@@ -11,8 +11,44 @@ Sound effects (Level 1, v6)
   Own work, dedicated to the public domain (CC0 1.0).
 - sfx_shot, sfx_hit, sfx_splash, sfx_machete: procedurally synthesised for this project (CC0 1.0).
 
-Music
-- music_loop.ogg: procedurally generated 132 BPM loop made for this project (CC0 1.0).
+Music (assets/audio/music/, trimmed to loops and converted to OGG for this game)
+
+[title / menu]
+"Tiki Bar Mixer" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+[calm island cruising]
+"Island Meet and Greet" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+[Level 1 boat combat]
+"Firebrand" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+[Level 1 reef dive]
+"Shadowlands 1 - Horizon" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+[victory / level complete]
+"Beachfront Celebration" Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+
+[boss fights: Siren Queen, Black Carabao]
+"Epic Boss Battle [Seamlessly Looping]" by Juhani Junkala (SubspaceAudio) - CC0 1.0
+https://opengameart.org/content/boss-battle-music
+
+[Level 2 jungle ATV run]
+"Bamboo Blitz" by Tsorthan Grove - CC0 1.0
+https://opengameart.org/content/bamboo-blitz
+
+(CC0 tracks: credit not required, given as a courtesy. Licences verified 2027-01-02.)
+
+- music_loop.ogg (fallback only): procedurally generated 132 BPM loop made for this project (CC0 1.0).
 
 Textures / sky
 - rock_face_03, coast_sand_01 textures and the sky panorama (sky_2k, converted from an HDRI):
@@ -27,4 +63,4 @@ Textures / sky
 - Everything else (karst islands, villages, piers, mangroves, drones, mines, wreck, vault, reef):
   procedural geometry written for this project.
 
-No third-party copyrighted sounds or models are included.
+Third-party content: only the music tracks above, used under their stated licences.
